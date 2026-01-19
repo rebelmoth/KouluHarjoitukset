@@ -1,0 +1,14 @@
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/bin/Debug/net10.0/JalonenExtra3
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/bin/Debug/net10.0/JalonenExtra3.deps.json
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/bin/Debug/net10.0/JalonenExtra3.runtimeconfig.json
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/bin/Debug/net10.0/JalonenExtra3.dll
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/bin/Debug/net10.0/JalonenExtra3.pdb
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/obj/Debug/net10.0/JalonenExtra3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/obj/Debug/net10.0/JalonenExtra3.AssemblyInfoInputs.cache
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/obj/Debug/net10.0/JalonenExtra3.AssemblyInfo.cs
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/obj/Debug/net10.0/JalonenExtra3.csproj.CoreCompileInputs.cache
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/obj/Debug/net10.0/JalonenExtra3.dll
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/obj/Debug/net10.0/refint/JalonenExtra3.dll
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/obj/Debug/net10.0/JalonenExtra3.pdb
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/obj/Debug/net10.0/JalonenExtra3.genruntimeconfig.cache
+/Users/oonahakkarainen/Library/CloudStorage/OneDrive-Salonseudunkoulutuskuntayhtymä/Ohjelmointi/c#/Extratehtavat/JalonenExtra3/JalonenExtra3/obj/Debug/net10.0/ref/JalonenExtra3.dll
